@@ -1,0 +1,15 @@
+name: JustSpawn
+version: 1.1
+main: me.Jacob7870.justSetSpawn.JustSetSpawn
+api-version: 1.21
+commands:
+  setspawn:
+    description: Set the spawn location.
+    permission: justspawn.admin
+  spawnedit:
+    description: Change the command and name.
+    permission: justspawn.admin
+
+permissions:
+  justspawn.admin:
+    default: op
